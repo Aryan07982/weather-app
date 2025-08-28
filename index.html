@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
     <title>Weather App</title>
 </head>
 <body>
@@ -16,23 +16,24 @@
         </div>
 
         <div class="weather">
-            <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="weather-icon">
-            <div class="temperature">30C</div>
-            <div class="city-name">Kolkata</div>
+            <img src="https://openweathermap.org/img/wn/02d@4x.png" alt="weather-icon" id="weather-icon">
+            <div class="temperature">25&deg;C</div>
+            <div class="feels-like">feels amazing</div>
+            <div class="city-name">Hogwarts</div>
         </div>
 
         <div class="weather-conditions">
             <div class="humidity">
                 <img src="humidity.png" alt="humidity-icon">
                 <div>
-                    <div class="humidityStat">70%</div>
+                    <div class="humidityStat">50%</div>
                     <p>Humidity</p>
                 </div>
             </div>
             <div class="wind-speed">
                 <img src="windy.png" alt="wind speed icon">
                 <div>
-                    <div class="windSpeedStat">40kmph</div>
+                    <div class="windSpeedStat">15kmph</div>
                     <p>Wind Speed</p>
                 </div>
             </div>
